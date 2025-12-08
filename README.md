@@ -70,7 +70,7 @@ get msp_override_channels_mask
 
 The MSP OVERRIDE mode in Betaflight enables the autopilot (Raspberry Pi) to override specific AUX values, granting it direct control of the drone. When activated, this mode allows the autopilot to adjust parameters such as ROLL, PITCH, YAW, THROTTLE, and AUX values. In this setup, we are using MSP OVERRIDE to manage the drone’s direction, speed, overall flight, and to trigger the servo module linked to SERVO1 (AUX2).
 
-The msp_override_channels_mask variable in Betaflight determines which transmitter (radio controller) channels will be overridden by the autopilot. In our scenario, channels are reserved for ROLL, PITCH, YAW, and THROTTLE for flight control, and AUX2 for activating SERVO1 to be able to release the bomb when necessary.
+The msp_override_channels_mask variable in Betaflight determines which transmitter (radio controller) channels will be overridden by the autopilot. In our scenario, channels are reserved for ROLL, PITCH, YAW, and THROTTLE for flight control, and AUX2 for activating SERVO1.
 
 It’s important to note that the mask logic follows a reversed bit-order. For clarity, refer to the diagram below, which explains how the mask value was calculated as 47 (0x00101111) and why these channels were selected.
 
